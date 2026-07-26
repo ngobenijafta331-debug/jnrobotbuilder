@@ -1,0 +1,2 @@
+# jnrobotbuilder
+A forex trader 
